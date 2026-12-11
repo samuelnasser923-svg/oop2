@@ -1,0 +1,2 @@
+﻿Rectangle: length = 4, width = 5, color = blue -> area = 20.0
+Triangle: base = 6, height = 3, color = red -> area = 9.0

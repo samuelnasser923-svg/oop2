@@ -1,0 +1,16 @@
+﻿Student: Aly(Cairo)
+Number of courses: 3
+Grades:
+Math: 90
+Physics: 75
+Programming: 95
+Average: 86.66666666666667
+
+Teacher: Mona(Alexandria)
+Add Math: true
+Add Math again: false
+Add Physics: true
+Remove Chemistry: false
+Remove Physics: true
+Number of courses: 1
+Courses: [Math]
